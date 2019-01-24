@@ -15,3 +15,13 @@ maven, logforj? 등등
 4. JDBC를 위한 API 지원
 
 메이븐프로젝트는 라이브러리 버전을 관리하기위해 쓰고있다
+
+의존성주입 (DI) 느슨한결합이 주요강점 
+-DAO의 객체를 의존관계만 주입해놓는다.
+
+Spring 설정파일
+-configration 파일이라고 한다.(xml로도 가능하고 java파일로도 가능하다)
+
+Spring Container 를 생성(interface)하면 그안에 beans가 있다.
+<constructor-arg> 방식 => Bean의 하위태그로 설정하며 bean객체 또는 값을 생성
+<property> 방식 => Bean의 하위태그로 설정한 bean객체 또는 값을 property를 통해 주입
