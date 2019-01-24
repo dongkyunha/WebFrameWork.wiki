@@ -55,4 +55,11 @@ Aspect - 여러객체에서 공통관심사항
 Advice - 어느 시점에 어떤 공통 관심기능(Aspect)을 적용할지 정의
 Weaving - 어떤 Advice를 어떤 Pointcut에 적용시킬것인지
 
-pom.xml 에 dependency 를 넣는다(lib를 위해)
+pom.xml 에 dependency 를 넣는다(lib를 위해) - https://mvnrepository.com
+xml이 여러개일경우 배열방식을 이용해 Factory에 넣는다
+
+ex)
+String[] config = {
+		"applicationContext.xml", "commonConcern.xml"
+};
+ApplicationContext factory = new ClassPathXmlApplicationContext(config);
