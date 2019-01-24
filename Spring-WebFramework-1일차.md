@@ -34,3 +34,10 @@ ex)
 <bean id=“dao” class=“spring.di.model.OracleDAO”/> //Bean 객체주입
 <bean id=“service” class=“spring.di.model.service.BusinessService”> < property name=“dao” ref=“dao”> </bean> // name 은 service의 객체이름과 같아야 하고 ref는 위의 bean객체 id와 같아야 한다.
 
+@Service => 서비스객체
+@Controller => 컨트롤러
+@Repository => dao 객체
+@Conponent => 
+데이터 타입을 가지고 스프링컨테이너에서 불러온다.(같은 데이터타입을)
+
+오토와이어의 경우 dao 객체가 여러개면 가져올수있는 타입이 많아 오류가 일어난다.
