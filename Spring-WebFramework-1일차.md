@@ -29,3 +29,4 @@ Spring Container 를 생성(interface)하면 그안에 beans가 있다.
 ex)
 <bean id=“dao” class=“spring.di.model.OracleDAO”/> //객체 정의
 <bean id=“service” class=“spring.di.model.service.BusinessService”> <constructor-argref=“dao”> </bean> //service에게 정의된 객체 dao를 넘김
+
