@@ -44,6 +44,15 @@ ex)
 
 객체 생성법
 1. 명시적(DI) xml (BeanFactory factory = new GenericXmlApplicationContext(resource);)
-2. 자동 @ 써서 진행(xml) (ApplicationContext factory = new GenericXmlApplicationContext(resource);) @Repository @autowired @inject 를 이용해서 연결
+2. 자동 @ 써서 진행(xml) (ApplicationContext factory = new GenericXmlApplicationContext(resource);) 
+어노테이션이 정의되었던 부분만 부른다. @Repository @Autowired @inject 를 이용해서 연결
 3. java에서 진행 (ApplicationContext factory = new AnnotationConfigApplicationContext(Factory.class);)
 
+Spring AOP 용어
+Aspect - 여러객체에서 공통관심사항
+**JoinPoint - Aspect가 적용 될 수 있는 시점
+**Pointcut - 공통 관심사항이 적용될 JoinPoint
+Advice - 어느 시점에 어떤 공통 관심기능(Aspect)을 적용할지 정의
+Weaving - 어떤 Advice를 어떤 Pointcut에 적용시킬것인지
+
+pom.xml 에 dependency 를 넣는다(lib를 위해)
