@@ -41,3 +41,8 @@ ex)
 데이터 타입을 가지고 스프링컨테이너에서 불러온다.(같은 데이터타입을)
 
 오토와이어의 경우 dao 객체가 여러개면 가져올수있는 타입이 많아 오류가 일어난다.
+
+객체 생성법
+1. 명시적(DI) xml (ApplicationContext factory = new GenericXmlApplicationContext(resource);)
+2. 자동 @ 써서 진행(xml)
+3. java에서 진행 (ApplicationContext factory = new AnnotationConfigApplicationContext(Factory.class);)
