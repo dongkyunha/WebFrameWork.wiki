@@ -30,7 +30,7 @@ ex)
 <bean id=“dao” class=“spring.di.model.OracleDAO”/> //객체 정의
 <bean id=“service” class=“spring.di.model.service.BusinessService”> <constructor-argref=“dao”> </bean> //service에게 정의된 객체 dao를 넘김
 
-
 ex)
 <bean id=“dao” class=“spring.di.model.OracleDAO”/> //Bean 객체주입
 <bean id=“service” class=“spring.di.model.service.BusinessService”> < property name=“dao” ref=“dao”> </bean> // name 은 service의 객체이름과 같아야 하고 ref는 위의 bean객체 id와 같아야 한다.
+
