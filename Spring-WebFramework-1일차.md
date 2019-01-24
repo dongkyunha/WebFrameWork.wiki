@@ -43,6 +43,7 @@ ex)
 오토와이어의 경우 dao 객체가 여러개면 가져올수있는 타입이 많아 오류가 일어난다.
 
 객체 생성법
-1. 명시적(DI) xml (ApplicationContext factory = new GenericXmlApplicationContext(resource);)
-2. 자동 @ 써서 진행(xml)
+1. 명시적(DI) xml (BeanFactory factory = new GenericXmlApplicationContext(resource);)
+2. 자동 @ 써서 진행(xml) (ApplicationContext factory = new GenericXmlApplicationContext(resource);) @Repository @autowired @inject 를 이용해서 연결
 3. java에서 진행 (ApplicationContext factory = new AnnotationConfigApplicationContext(Factory.class);)
+
