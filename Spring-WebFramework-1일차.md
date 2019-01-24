@@ -13,3 +13,5 @@ maven, logforj? 등등
 2. AOP(Aspect Oriented Programming) 지원
 3. POJO(Plain Old Java Object) 지원
 4. JDBC를 위한 API 지원
+
+메이븐프로젝트는 라이브러리 버전을 관리하기위해 쓰고있다
