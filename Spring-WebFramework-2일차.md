@@ -24,3 +24,28 @@ controller 에 메소드 하나가 추가될때마다 하나의 jsp와 ??? 가 �
 
 파라미터로 model을 선언하여 값을 넣는다. (그럼 view단에서 값을 받아올수 있다.)
 
+같은 이름의 맵핑이 있을때, 맵핑의 메소드 방식에따라서도 구분이 된다.(get방식, post방식)
+ex) 같은 이름일때,
+@RequestMapping(value="/insert_form.do", method=RequestMethod.POST)
+@RequestMapping(value="/insert_form.do", method=RequestMethod.GET)
+
+커맨드객체 = 뷰에서 입력한 데이터를 객체를 이용해서 저장하기 위함.
+단, 보내는 밸류의 네임과 받는 객체의 변수명이 같아야 들어감.
+
+Persistence Framework
+
+mybatis 를 쓰기위해 라이브러리를 가져오는건 spring-jdbc, mybatis, mybatis-spring 3가지 라이브러리를 가져온다.
+
+또한 사용하기위해 mybatis-config파일을 연결시켜줘야한다.(스프링 컨테이너에)
+<!-- mybatis setting -->
+<bean id="sqlSessionTemplate" class="org.mybatis.spring.SqlSessionTemplate">
+	<constructor-arg name="sqlSessionFactory" ref="sqlSessionFactory"/>
+</bean>
+<bean id="sqlSessionFactory" class="org.mybatis.spring.SqlSessionFactoryBean">
+	<property name="dataSource" ref="dataSource"/>
+	<property name="configLocation" value="/WEB-INF/mybatis-config.xml"/>
+</bean>
+<bean id="dataSource" class="org.springframework.jndi.JndiObjectFactoryBean">
+	<property name="jndiName" value="jdbc/oracle"/>
+	<property name="resourceRef" value="true"/>
+</bean>
