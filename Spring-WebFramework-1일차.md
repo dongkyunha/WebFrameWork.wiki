@@ -22,7 +22,7 @@ maven, logforj? 등등
 Spring 설정파일
 -configration 파일이라고 한다.(xml로도 가능하고 java파일로도 가능하다)
 
-Spring Container 를 생성(interface)하면 그안에 beans가 있다.
+Spring Container 를 생성하면 그안에 beans가 있다.
 <constructor-arg> 방식 => Bean의 하위태그로 설정하며 bean객체 또는 값을 생성
 <property> 방식 => Bean의 하위태그로 설정한 bean객체 또는 값을 property를 통해 주입
 
