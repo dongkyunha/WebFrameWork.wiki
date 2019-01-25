@@ -20,5 +20,7 @@ ViewResolver 는 View 의 타입을 선택할수 있게 도와준다.
 
 controller 에 메소드 하나가 추가될때마다 하나의 jsp와 ??? 가 추가된다.
 
+@requestmapping 에서 modelandview 가 아닌 String 이나 반환값이 다를때,
 
+파라미터로 model을 선언하여 값을 넣는다. (그럼 view단에서 값을 받아올수 있다.)
 
