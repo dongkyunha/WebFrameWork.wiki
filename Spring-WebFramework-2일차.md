@@ -16,7 +16,9 @@ controller 는 뷰와 데이터, 갈 위치를 설정해줘야 한다.
 
 ViewResolver 는 View 의 타입을 선택할수 있게 도와준다.
 
+부모스프링컨테이너 listener 가 있고 그 밑으로 servlet 하위 호환이 있다.
 
+controller 에 메소드 하나가 추가될때마다 하나의 jsp와 ??? 가 추가된다.
 
 
 
