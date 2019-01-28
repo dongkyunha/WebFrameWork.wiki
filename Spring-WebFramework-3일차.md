@@ -39,4 +39,6 @@ public String board_updateForm(@PathVariable int seq, Model model){
 
 
 https://www.comcbt.com/
+http://www.gisafirst.com/board/n1/list.php?tq=1401345095&word=%BD%C7%B1%E2
 
+정처기 따야지
