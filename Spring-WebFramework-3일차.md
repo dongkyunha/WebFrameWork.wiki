@@ -31,3 +31,12 @@ public String board_updateForm(@PathVariable int seq, Model model){
 
 @Around("execution(public * kosta.controller.*.*exe(..))")
 => 모든 public 중에서 kosta.controller 안에 모든 클래스 모든 메소드의 exe로 끝나는 함수들(..)=> 파라미터는 신경 쓰지않는다.
+
+트랜젝션이란 => 비지니스 로직을 진행하는데 있어 로직에 대해 무결성을 지키기 위해 하나의 범위를 잡아 두는것(즉, 중간에 잘못되었을때, 롤백하며 끝까지 수행이 된다면 커밋을 할수 있게 범위를 잡아준다)
+
+트랜젝션메소드는 서비스 메소드에서 처리한다.
+
+
+
+https://www.comcbt.com/
+
