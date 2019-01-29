@@ -11,3 +11,4 @@ log4j, lombok를 이용하여 test환경을 구축해서 Junit test 진행
 커넥션풀(CP) 설정하고 xml은 resource폴더로 가며 java는 java 폴더로 간다.
 
 위에서 말했다시피 root-context는 MVC외의 내용을 포함하므로, 모든 연결작업은 root-context로 간다.
+
